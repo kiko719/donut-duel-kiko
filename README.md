@@ -1,8 +1,8 @@
 # Donut Duel — Kiko's Ubi Ungu Gula Aren Donuts
 
-[![make.fun](https://img.shields.io/badge/make.fun-Donut%20Duel-blue)](https://make.fun/c/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7)
-[![Fee $0](https://img.shields.io/badge/fee-%240-brightgreen)](https://make.fun/c/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7)
-[![Prize $2](https://img.shields.io/badge/prize-%242-gold)](https://make.fun/c/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7)
+[![make.fun · u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7](https://make.fun/badge/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7.svg)](https://make.fun/bounty/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7)
+[![rank](https://make.fun/badge/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/kiko719/donut-duel-kiko/rank.svg)](https://make.fun/bounty/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7)
+[![reward](https://make.fun/badge/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/kiko719/donut-duel-kiko/reward.svg)](https://make.fun/bounty/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7)
 
 Entry for [Donut Duel: Recipes Go Head to Head](https://make.fun/c/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7) on make.fun — fee $0, prize $2, deadline 13 Dec 2026 08:00 WIB.
 
