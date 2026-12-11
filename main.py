@@ -15,7 +15,7 @@ Glaze: 100 g gula halus, 60 ml santan kental, 2 sdm jus pandan; taburan 30 g kel
 1. Campur ragi, susu hangat, dan 1 sdt gula aren; diamkan 10 menit sampai berbusa.
 2. Aduk tepung, gula aren, ubi, telur, dan larutan ragi; uleni 8 menit, lalu masukkan mentega dan garam, uleni 5 menit sampai kalis.
 3. Tutup adonan; proofing 60 menit di suhu ruang sampai mengembang 2 kali lipat.
-4. Kempiskan, bagi jadi 8 bulatan 60 g, lubangi tengahnya, istirahatkan 20 menit.
+4. Kempiskan, bagi jadi 8 bulatan ±80 g, lubangi tengahnya, istirahatkan 20 menit.
 5. Goreng 2-3 donat sekali goreng dalam minyak 170°C, 2 menit per sisi sampai cokelat keemasan; tiriskan.
 6. Aduk gula halus, santan, dan jus pandan jadi glaze; celup donat selagi hangat, taburi kelapa sangrai. Sajikan.
 """
