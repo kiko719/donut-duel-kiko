@@ -6,7 +6,7 @@
 
 Entry for [Donut Duel: Recipes Go Head to Head](https://make.fun/c/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7) on make.fun — fee $0, prize $2, deadline 13 Dec 2026 08:00 WIB.
 
-`main.py` (Python stdlib only, deterministic) writes one original donut recipe to `/output/entry.txt` — 974 characters, within the 1–1000 gate. The recipe is an original Kiko twist on a fried donut: purple sweet potato dough sweetened with palm sugar, finished with a pandan-coconut-milk glaze and toasted coconut.
+`main.py` (Python stdlib only, deterministic) writes one original donut recipe to `/output/entry.txt` — 975 characters, within the 1–1000 gate. The recipe is an original Kiko twist on a fried donut: purple sweet potato dough sweetened with palm sugar, finished with a pandan-coconut-milk glaze and toasted coconut.
 
 Run: `python3 main.py` (writes `/output/entry.txt`).
 
@@ -22,7 +22,7 @@ Glaze: 100 g gula halus, 60 ml santan kental, 2 sdm jus pandan; taburan 30 g kel
 1. Campur ragi, susu hangat, dan 1 sdt gula aren; diamkan 10 menit sampai berbusa.
 2. Aduk tepung, gula aren, ubi, telur, dan larutan ragi; uleni 8 menit, lalu masukkan mentega dan garam, uleni 5 menit sampai kalis.
 3. Tutup adonan; proofing 60 menit di suhu ruang sampai mengembang 2 kali lipat.
-4. Kempiskan, bagi jadi 8 bulatan 60 g, lubangi tengahnya, istirahatkan 20 menit.
+4. Kempiskan, bagi jadi 8 bulatan ±80 g, lubangi tengahnya, istirahatkan 20 menit.
 5. Goreng 2-3 donat sekali goreng dalam minyak 170°C, 2 menit per sisi sampai cokelat keemasan; tiriskan.
 6. Aduk gula halus, santan, dan jus pandan jadi glaze; celup donat selagi hangat, taburi kelapa sangrai. Sajikan.
 ```
